@@ -33,9 +33,20 @@ export const projects: Project[] = [
 	{
 		name: 'Acter',
 		repo: 'acter',
+		series: 'you-are-now-the-whole-team',
 		description: {
 			en: 'An accessible terminal for screen reader users. Its default mode is conversational: you type a command in an edit field and the result lands in a reviewable buffer where each command is a heading, so you navigate your session history the way you navigate a web page. Short output is read automatically, longer output is announced, and a single keystroke switches to full terminal emulation for ncurses programs such as nano. Written in Rust with Tauri 2, Windows first. In active development.',
 			pt: 'Um terminal acessível para quem usa leitor de tela. Seu modo padrão é conversacional: você digita um comando em um campo de edição e o resultado cai em um buffer revisável onde cada comando é um cabeçalho, de modo que você navega o histórico da sessão do jeito que navega uma página web. Saída curta é lida automaticamente, saída longa é anunciada, e uma única tecla alterna para emulação completa de terminal para programas ncurses como o nano. Escrito em Rust com Tauri 2, Windows primeiro. Em desenvolvimento ativo.',
+		},
+	},
+	{
+		name: 'screen-readers-mcp',
+		repo: 'screen-readers-mcp',
+		site: 'https://marlon-sousa.com/screen-readers-mcp/',
+		series: 'you-are-now-the-whole-team',
+		description: {
+			en: 'A Model Context Protocol (MCP) server that gives an AI agent a real screen reader: it presses the keys a screen reader user presses, reads back what the reader spoke and sent to the braille display, and asks the person at the machine when it is stuck. The agent connects as a persona, an ordinary user, a validator that reports each failure against criteria such as WCAG, or an expert, and that choice decides what its findings mean. NVDA is the first reader, through an add-on; others join through bridges of their own, and one for VoiceOver on macOS is under way. The server is one program for Windows, macOS and Linux. In alpha.',
+			pt: 'Um servidor Model Context Protocol (MCP) que dá a um agente de IA um leitor de tela de verdade: ele pressiona as teclas que quem usa leitor de tela pressiona, lê de volta o que o leitor falou e mandou para a linha braille, e pergunta à pessoa diante do computador quando empaca. O agente se conecta como uma persona, um usuário comum, um validador que relata cada falha contra critérios como os da WCAG, ou um especialista, e essa escolha decide o que as suas conclusões significam. O NVDA é o primeiro leitor, por meio de um complemento; outros entram por pontes próprias, e uma para o VoiceOver no macOS está a caminho. O servidor é um único programa para Windows, macOS e Linux. Em alfa.',
 		},
 	},
 	{
@@ -113,16 +124,6 @@ export const projects: Project[] = [
 			pt: 'Permite associar aplicativos dinamicamente a app modules já existentes do NVDA (ou desvinculá-los completamente) sem escrever nenhuma linha de Python.',
 		},
 		fallbackVersion: '1.0.0',
-	},
-	{
-		name: 'screen-readers-mcp',
-		repo: 'screen-readers-mcp',
-		site: 'https://marlon-sousa.com/screen-readers-mcp/',
-		series: 'you-are-now-the-whole-team',
-		description: {
-			en: 'A Model Context Protocol (MCP) server that gives an AI agent a real screen reader: it presses the keys a screen reader user presses, reads back what the reader spoke and sent to the braille display, and asks the person at the machine when it is stuck. The agent connects as a persona, an ordinary user, a validator that reports each failure against criteria such as WCAG, or an expert, and that choice decides what its findings mean. NVDA is the first reader, through an add-on; others join through bridges of their own, and one for VoiceOver on macOS is under way. The server is one program for Windows, macOS and Linux. In alpha.',
-			pt: 'Um servidor Model Context Protocol (MCP) que dá a um agente de IA um leitor de tela de verdade: ele pressiona as teclas que quem usa leitor de tela pressiona, lê de volta o que o leitor falou e mandou para a linha braille, e pergunta à pessoa diante do computador quando empaca. O agente se conecta como uma persona, um usuário comum, um validador que relata cada falha contra critérios como os da WCAG, ou um especialista, e essa escolha decide o que as suas conclusões significam. O NVDA é o primeiro leitor, por meio de um complemento; outros entram por pontes próprias, e uma para o VoiceOver no macOS está a caminho. O servidor é um único programa para Windows, macOS e Linux. Em alfa.',
-		},
 	},
 ];
 

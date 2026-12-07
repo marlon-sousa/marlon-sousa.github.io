@@ -114,9 +114,9 @@ const en = {
 
 	'projects.title': 'Projects',
 	'projects.description':
-		'NVDA add-ons, accessibility tools and the Itinera workflow framework, developed by Marlon Sousa',
+		'NVDA add-ons, accessibility tools, Rust libraries and the Itinera workflow framework, developed by Marlon Sousa',
 	'projects.intro':
-		'Open-source tools I have built: an accessible terminal, a workflow framework, NVDA add-ons that sharpen everyday screen reader workflows, and infrastructure for testing accessible software automatically. Each shows its latest release, read from GitHub when the site is built.',
+		'Open-source tools I have built: an accessible terminal; screen-readers-mcp, which gives an AI agent a real screen reader; the Itinera workflow framework; Gherkin Glass, which turns Gherkin specifications into a website; two Rust libraries, snapfit and compile-outcomes; and NVDA add-ons that sharpen everyday screen reader workflows. Where there is a release, the card shows the latest one, read from GitHub when the site is built.',
 	'projects.view': 'View {repo} on GitHub',
 	'projects.site': 'Visit the {name} website',
 	'projects.series': 'Read how {name} was built',
@@ -238,9 +238,9 @@ const pt: Record<UIKey, string> = {
 
 	'projects.title': 'Projetos',
 	'projects.description':
-		'Complementos para o NVDA, ferramentas de acessibilidade e o framework de workflows Itinera, desenvolvidos por Marlon Sousa',
+		'Complementos para o NVDA, ferramentas de acessibilidade, bibliotecas Rust e o framework de workflows Itinera, desenvolvidos por Marlon Sousa',
 	'projects.intro':
-		'Ferramentas de código aberto que construí: um terminal acessível, um framework de workflows, complementos que afiam o trabalho diário com leitores de tela, e infraestrutura para testar software acessível automaticamente. Cada um mostra a sua versão mais recente, lida do GitHub quando o site é construído.',
+		'Ferramentas de código aberto que construí: um terminal acessível; o screen-readers-mcp, que dá a um agente de IA um leitor de tela de verdade; o framework de workflows Itinera; o Gherkin Glass, que transforma especificações em Gherkin em um site; duas bibliotecas Rust, o snapfit e o compile-outcomes; e complementos que afiam o trabalho diário com leitores de tela. Onde há uma versão publicada, o cartão mostra a mais recente, lida do GitHub quando o site é construído.',
 	'projects.view': 'Ver {repo} no GitHub',
 	'projects.site': 'Visitar o site do {name}',
 	// The series is written in English only, so the link says so before it is followed.
