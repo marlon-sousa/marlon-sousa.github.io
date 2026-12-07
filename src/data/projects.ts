@@ -117,9 +117,11 @@ export const projects: Project[] = [
 	{
 		name: 'screen-readers-mcp',
 		repo: 'screen-readers-mcp',
+		site: 'https://marlon-sousa.com/screen-readers-mcp/',
+		series: 'you-are-now-the-whole-team',
 		description: {
-			en: 'A Model Context Protocol (MCP) server that lets AI agents drive screen readers like NVDA: sending keyboard gestures, reading spoken and brailled output back, and running automated functional tests of screen reader add-ons.',
-			pt: 'Um servidor Model Context Protocol (MCP) que permite a agentes de IA dirigir leitores de tela como o NVDA: enviar gestos de teclado, ler de volta a saída falada e em braille, e rodar testes funcionais automatizados de complementos de leitor de tela.',
+			en: 'A Model Context Protocol (MCP) server that gives an AI agent a real screen reader: it presses the keys a screen reader user presses, reads back what the reader spoke and sent to the braille display, and asks the person at the machine when it is stuck. The agent connects as a persona, an ordinary user, a validator that reports each failure against criteria such as WCAG, or an expert, and that choice decides what its findings mean. NVDA is the first reader, through an add-on; others join through bridges of their own, and one for VoiceOver on macOS is under way. The server is one program for Windows, macOS and Linux. In alpha.',
+			pt: 'Um servidor Model Context Protocol (MCP) que dá a um agente de IA um leitor de tela de verdade: ele pressiona as teclas que quem usa leitor de tela pressiona, lê de volta o que o leitor falou e mandou para a linha braille, e pergunta à pessoa diante do computador quando empaca. O agente se conecta como uma persona, um usuário comum, um validador que relata cada falha contra critérios como os da WCAG, ou um especialista, e essa escolha decide o que as suas conclusões significam. O NVDA é o primeiro leitor, por meio de um complemento; outros entram por pontes próprias, e uma para o VoiceOver no macOS está a caminho. O servidor é um único programa para Windows, macOS e Linux. Em alfa.',
 		},
 	},
 ];
